@@ -18,7 +18,7 @@ Exceeding the player limit for your hardware can overload your machine (your CPU
 
 TRIBES has an internal limit of 128 players, but we don't recommend that you exceed 32, even if your server can handle it.  The more players you allow on you server, the more load you are also placing on the clients, who need to process and render all players visible to them.  Clients with lower end processors will not be able to play effectively on games with player counts of over 32.
 
-Your Internet upstream & downstream rate also have a big impact on lag.  If your Internet bandwidth is not sufficient to support the number of player in the game, the players will experience this as lag.  Using the default `$pref::packetRate` and `$pref::packetSize` settings (mentioned below in the [Basic Config File](#Basic Config File), and covered in more detail in the **Advanced Administration** page) each client to your server will consume 16Kbps.  Some Internet connections do not have equal upload and download rates, use the smaller number in this table:
+Your Internet upstream & downstream rate also have a big impact on lag.  If your Internet bandwidth is not sufficient to support the number of player in the game, the players will experience this as lag.  Using the default `$pref::packetRate` and `$pref::packetSize` settings (mentioned below in the [Basic Config File](#basic-config-file), and covered in more detail in the **Advanced Administration** page) each client to your server will consume 16Kbps.  Some Internet connections do not have equal upload and download rates, use the smaller number in this table:
 
 | Internet Connection Rate (Kbps)         | Number of Players |
 | --------------------------------------- | ----------------- |
@@ -39,7 +39,7 @@ The server config file consists of a plain text file placed in the _tribes\confi
 
 Save the Basic Config text file into a file called _serverConfig.cs_ in your _tribes\config_ directory. Make sure to edit the `$Server::Hostname`, `$Server::Info` and `$AdminPassword` fields.
 
-[CLICK HERE FOR basic serverConfig.cs file](Documents/Wiki/ServerConfig.cs)
+[CLICK HERE FOR basic serverConfig.cs file](https://github.com/shaykbake/Tribes/blob/main/Documents/Wiki/ServerConfig.cs)
 
 | Variable | Explanation |
 | -------- | ----------- |
@@ -85,7 +85,7 @@ Remote administration of a server is basically handled in two ways, either from 
 SAD("password");
 ```
 
-See the [Basic Config File](http://sierrastudios.com/games/tribesplayers/server-basic-config.html#BasicConfig) on setting an admin password. Note that if you are connected to a game you are hosting (i.e., not running a dedicated server), you automatically have admin rights. Once you are an admin, the server menu will appear slightly different.  Whereas non-admin clients see options such as "vote to change mission", if you have admim rights, the menu will simply say "change mission".  No vote will be called, and the action will take place immediately.
+See the [Basic Config File](#basic-config-file) on setting an admin password. Note that if you are connected to a game you are hosting (i.e., not running a dedicated server), you automatically have admin rights. Once you are an admin, the server menu will appear slightly different.  Whereas non-admin clients see options such as "vote to change mission", if you have admim rights, the menu will simply say "change mission".  No vote will be called, and the action will take place immediately.
 
 There are a few console commands witch require arguments and are therefor not in the server menu.  These functions are client side scripts that effect changes on the server:
 
