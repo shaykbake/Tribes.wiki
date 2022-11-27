@@ -190,8 +190,8 @@ Port addresses are ignored for banning purposes, but they can be entered. Exampl
 
 ```
 "IP:198.34.78.130:28000"        // Ban an explicit address, the port is ignored 
-"IP:198.34.78.130"                   // Works the same as ubove 
-"IP:121.42.45.*"                       // Ban everyone on the 121.42.45 network 
+"IP:198.34.78.130"              // Works the same as ubove 
+"IP:121.42.45.*"                // Ban everyone on the 121.42.45 network 
 ```
 
 Functions used to manipulate the banlist:
@@ -212,6 +212,7 @@ Banning does not kick a player.  To do this use the Net::Kick function described
 The mission list is used to control the list of missions presented to the player on both the Host Game screen and the server menu.  It is also used to initialize the next mission array which controls which mission to load after a mission finishes.
 
 **Note:** The missionList.cs file was added to simplify mission list management, and will be released in version 1.2 of TRIBES.  If you don't have 1.2 (it hasn't been released at the time that this was written), you can download the missionList.cs file and put it in your _tribes\config_ directory.
+
 [Download MissionList.cs Here](https://github.com/shaykbake/Tribes/blob/main/Documents/Wiki/missionList.cs)
 
 Mission list functions:
